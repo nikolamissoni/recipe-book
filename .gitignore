@@ -1,0 +1,75 @@
+# ===============================
+# Flutter/Dart
+# ===============================
+**/buil/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.idea/
+**/.vscode/
+**/pubspec.lock
+
+# macOS
+.DS_Store
+
+# Flutter Web
+**/web/generated_plugin_registration.dart
+
+# ===============================
+# Java / Spring Boot
+# ===============================
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+**/.idea/
+**/.vscode/
+**/*.iml
+
+# Maven
+**/dependency-reduced-pom.xml
+**/release.properties
+**/buildNumber.properties
+
+# Gradle
+**/.gradel/
+**/build/
+
+# ===============================
+# Enviroment Files
+# ===============================
+.env
+**/.env
+.env.*
+
+# ===============================
+# Logs and Debug files
+# ===============================
+*.log
+**/logs/
+hs_err_pid*
+replay_pid*
+
+# ===============================
+# Docker
+# ===============================
+**/docker-compose.override.yml
+**/Dockerfile.local
+**/.docker/
+
+# ===============================
+# System Trash
+# ===============================
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+*.tmp
+
+# ===============================
+# Node.js (if needed)
+# ===============================
+**/node_modules/
+**/package-lock.json
+**/yarn.lock
